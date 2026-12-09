@@ -1,0 +1,17 @@
+[
+  {
+    "date": "ertyuio",
+    "montant": 234567890,
+    "catégorie": "alimentation"
+  },
+  {
+    "date": "azertyuio",
+    "montant": 1234567890,
+    "catégorie": "logement"
+  },
+  {
+    "date": "azertyui",
+    "montant": 2345678,
+    "catégorie": "logement"
+  }
+]
